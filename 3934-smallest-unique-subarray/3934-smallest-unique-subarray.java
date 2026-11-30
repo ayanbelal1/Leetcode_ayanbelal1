@@ -47,10 +47,7 @@ class Solution {
         int high=0;
         long tempVal=0;
 
-        long power=1;
-        for(int calc=1;calc<=len-1;calc++){
-            power=(power*max)%mod;
-        }
+        long power=pow(max,len-1);
 
         while(high<n){
             long num=(long)nums[high];
@@ -73,5 +70,17 @@ class Solution {
             }
         }
         return false;
+    }
+    private long pow(long base, long exp) {
+        long result = 1;
+
+        while(exp>0) {
+            if((exp&1)==1) {
+                result=(result*base)%mod;
+            }
+            base=(base*base)%mod;
+            exp>>=1;
+        }
+        return result;
     }
 }
