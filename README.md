@@ -19,6 +19,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0200-number-of-islands](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0215-kth-largest-element-in-an-array) |
 | [0221-maximal-square](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0221-maximal-square) |
 | [0239-sliding-window-maximum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0239-sliding-window-maximum) |
@@ -294,6 +295,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0064-minimum-path-sum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0240-search-a-2d-matrix-ii) |
 | [0304-range-sum-query-2d-immutable](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0304-range-sum-query-2d-immutable) |
@@ -427,6 +429,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0079-word-search](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0200-number-of-islands) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0547-number-of-provinces](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0695-max-area-of-island) |
@@ -438,6 +441,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0200-number-of-islands) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0547-number-of-provinces](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0695-max-area-of-island) |
@@ -448,6 +452,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0695-max-area-of-island) |
 | [1254-number-of-closed-islands](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1254-number-of-closed-islands) |
