@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0879-profitable-schemes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0879-profitable-schemes) |
+| [0994-rotting-oranges](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0997-find-the-town-judge) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1024-video-stitching](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1024-video-stitching) |
@@ -306,6 +307,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0542-01-matrix](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0695-max-area-of-island) |
+| [0994-rotting-oranges](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0994-rotting-oranges) |
 | [1162-as-far-from-land-as-possible](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1162-as-far-from-land-as-possible) |
 | [1254-number-of-closed-islands](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1267-count-servers-that-communicate) |
@@ -452,6 +454,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0542-01-matrix](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0695-max-area-of-island) |
+| [0994-rotting-oranges](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0994-rotting-oranges) |
 | [1162-as-far-from-land-as-possible](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1162-as-far-from-land-as-possible) |
 | [1254-number-of-closed-islands](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1267-count-servers-that-communicate) |
