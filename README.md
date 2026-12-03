@@ -96,6 +96,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0007-reverse-integer) |
+| [0029-divide-two-integers](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0029-divide-two-integers) |
 | [0062-unique-paths](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0062-unique-paths) |
 | [0096-unique-binary-search-trees](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0096-unique-binary-search-trees) |
 | [0263-ugly-number](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0263-ugly-number) |
@@ -433,6 +434,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0029-divide-two-integers) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Depth-First Search
