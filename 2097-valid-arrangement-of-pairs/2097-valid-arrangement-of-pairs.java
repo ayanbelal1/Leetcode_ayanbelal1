@@ -51,11 +51,18 @@ class Solution {
 
 
     private void dfs(int key, ArrayList<Integer>ansList){
-        while(adj.containsKey(key) && !adj.get(key).isEmpty()){
-            int next=adj.get(key).remove(adj.get(key).size()-1);
-            dfs(next,ansList);
+        Deque<Integer>st=new ArrayDeque<>();
+        st.push(key);
+        while(!st.isEmpty()){
+            int curr=st.peek();
+            if(adj.containsKey(curr) && !adj.get(curr).isEmpty()){
+                int next=adj.get(curr).remove(adj.get(curr).size()-1);
+                st.push(next);
+            }
+            else{
+            ansList.add(st.pop());
+            }
         }
-        ansList.add(key);
     }
 
     private void calcDegree(){
