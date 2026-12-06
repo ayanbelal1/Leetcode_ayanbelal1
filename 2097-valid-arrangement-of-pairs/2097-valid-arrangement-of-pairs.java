@@ -1,14 +1,14 @@
 class Solution {
-    TreeMap<Integer,ArrayList<Integer>>adj;
-    TreeMap<Integer,Integer>inDegree,outDegree;
+    HashMap<Integer,ArrayList<Integer>>adj;
+    HashMap<Integer,Integer>inDegree,outDegree;
     int size,start,n;
 
     public int[][] validArrangement(int[][] pairs) {
 
         n=pairs.length;
-        adj=new TreeMap<>();
-        inDegree=new TreeMap<>();
-        outDegree=new TreeMap<>();
+        adj=new HashMap<>();
+        inDegree=new HashMap<>();
+        outDegree=new HashMap<>();
         start=-1;
 
         for(int []all:pairs){
