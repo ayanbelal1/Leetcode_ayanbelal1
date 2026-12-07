@@ -15,20 +15,25 @@ class Solution {
 
         for(int i=0;i<n;i++){
             char ch=sb.charAt(i);
-            if(i==0&&ch=='H'&&i+1<n&&sb.charAt(i+1)=='.') sb.setCharAt(i+1,'B');
+            if(i==0&&ch=='H'&&i+1<n&&sb.charAt(i+1)=='.'){
+                sb.setCharAt(i+1,'B');
+                ans++;
+            }
             if(i-1>=0&& sb.charAt(i-1)!='B'){
                 if(ch=='H'){
-                    if((i+1==n||sb.charAt(i+1)!='.')&& sb.charAt(i-1)=='.') sb.setCharAt(i-1,'B');
+                    if((i+1==n||sb.charAt(i+1)!='.')&& sb.charAt(i-1)=='.'){
+                        sb.setCharAt(i-1,'B');
+                        ans++;
+                    }
                     else{
-                        if(i+1<n&&sb.charAt(i+1)=='.') sb.setCharAt(i+1,'B');
+                        if(i+1<n&&sb.charAt(i+1)=='.'){
+                            sb.setCharAt(i+1,'B');
+                            ans++;
+                        }
                     }
                 }
             }
         }
-        for(int i=0;i<n;i++){
-            char ch=sb.charAt(i);
-            if(ch=='B') ans++;
-        } 
         return ans==0?sb.charAt(0)=='H'?-1:0:ans;
     }
 }
