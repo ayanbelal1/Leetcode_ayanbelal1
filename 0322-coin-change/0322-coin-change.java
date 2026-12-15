@@ -5,27 +5,21 @@ class Solution {
 
     public int coinChange(int[] coins, int amount) {
         n=coins.length;
-        this.coins=coins;
-
         dp=new int[n+1][amount+1];
-        for(int []row:dp){
-            Arrays.fill(row,-1);
-        }
-        int ans=solve(0,amount);
-        return ans>=(int)1e9?-1:ans;
-    }
-    private int solve(int i,int amt){
-
-        if(amt==0) return 0;
-        if(i==n) return (int)1e9;
-        if(dp[i][amt]!=-1) return dp[i][amt];
-        int skip=solve(i+1,amt);
-
-        int take=(int)1e9;
-        if(amt>=coins[i]){
-            take=1+solve(i,amt-coins[i]);
+        for(int i=1;i<=amount;i++){
+            dp[0][i]=(int)1e9;
         }
 
-        return dp[i][amt]=Math.min(take,skip);
+        for(int i=1;i<=n;i++){
+            for(int j=1;j<=amount;j++){
+                int skip=dp[i-1][j];
+                int take=(int)1e9;
+                if(j>=coins[i-1]){
+                    take=1+dp[i][j-coins[i-1]];
+                }
+                dp[i][j]=Math.min(take,skip);
+            }
+        }
+        return dp[n][amount]>=(int)1e9?-1:dp[n][amount];
     }
 }
