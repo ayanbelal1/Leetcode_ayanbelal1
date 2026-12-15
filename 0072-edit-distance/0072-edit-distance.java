@@ -1,33 +1,36 @@
 class Solution {
     public int minDistance(String word1, String word2) {
-        int[][] cache = new int[word1.length() + 1][word2.length() + 1];
+        int n=word1.length();
+        int m=word2.length();
 
-        for (int i = 0; i <= word1.length(); i++) {
-            for (int j = 0; j <= word2.length(); j++) {
-                cache[i][j] = -1;
+        if(n==0){
+            return m;
+        }
+        if(m==0){
+            return n;
+        }
+
+        int [][]dp=new int[n+1][m+1];
+        for(int i=0;i<=n;i++){
+            dp[i][0]=i;
+        }
+        for(int i=0;i<=m;i++){
+            dp[0][i]=i;
+        }
+
+        for(int i=1;i<=n;i++){
+            char ch1=word1.charAt(i-1);
+            for(int j=1;j<=m;j++){
+                char ch2=word2.charAt(j-1);
+
+                if(ch1==ch2){
+                    dp[i][j]=dp[i-1][j-1];
+                }
+                else{
+                    dp[i][j]=1+Math.min(dp[i-1][j-1],Math.min(dp[i][j-1],dp[i-1][j]));
+                }
             }
         }
-
-        return dp(word1, word2, word1.length(), word2.length(), cache);      
+        return dp[n][m];
     }
-
-    private int dp(String word1, String word2, int i, int j, int[][] cache) {
-        if (i == 0) return j;
-        if (j == 0) return i;
-        if (cache[i][j] != -1) return cache[i][j];
-
-        if (word1.charAt(i - 1) == word2.charAt(j - 1)) {
-            cache[i][j] = dp(word1, word2, i - 1, j - 1, cache);
-        } else {
-            cache[i][j] = 1 + Math.min(
-                dp(word1, word2, i - 1, j, cache),        
-                Math.min(
-                    dp(word1, word2, i, j - 1, cache),    
-                    dp(word1, word2, i - 1, j - 1, cache) 
-                )
-            );
-        }
-
-        return cache[i][j];
-    }   
 }
