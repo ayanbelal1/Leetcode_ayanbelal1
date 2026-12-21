@@ -165,6 +165,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0856-score-of-parentheses](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1021-remove-outermost-parentheses) |
+| [1092-shortest-common-supersequence](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1092-shortest-common-supersequence) |
 | [1436-destination-city](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1436-destination-city) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -262,6 +263,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1024-video-stitching](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1024-video-stitching) |
 | [1027-longest-arithmetic-subsequence](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1027-longest-arithmetic-subsequence) |
 | [1043-partition-array-for-maximum-sum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1043-partition-array-for-maximum-sum) |
+| [1092-shortest-common-supersequence](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1092-shortest-common-supersequence) |
 | [1155-number-of-dice-rolls-with-target-sum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1155-number-of-dice-rolls-with-target-sum) |
 | [1162-as-far-from-land-as-possible](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1162-as-far-from-land-as-possible) |
 | [1223-dice-roll-simulation](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1223-dice-roll-simulation) |
@@ -671,4 +673,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0322-coin-change](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0518-coin-change-ii) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1092-shortest-common-supersequence](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1092-shortest-common-supersequence) |
 <!---LeetCode Topics End-->
