@@ -113,6 +113,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0096-unique-binary-search-trees](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0096-unique-binary-search-trees) |
 | [0263-ugly-number](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0264-ugly-number-ii) |
+| [0319-bulb-switcher](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0367-valid-perfect-square) |
 | [0368-largest-divisible-subset](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0368-largest-divisible-subset) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0375-guess-number-higher-or-lower-ii) |
@@ -685,4 +686,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0583-delete-operation-for-two-strings) |
 | [1092-shortest-common-supersequence](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1092-shortest-common-supersequence) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
