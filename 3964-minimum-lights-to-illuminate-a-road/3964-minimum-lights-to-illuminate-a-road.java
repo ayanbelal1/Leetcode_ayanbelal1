@@ -10,18 +10,9 @@ class Solution {
                 if(r+1<n) helper[r+1]-=1;
             }
         }
-        // for(int i=0;i<n;i++){
-        //     System.out.print(helper[i]+" ");
-        // }
-        System.out.println();
         for(int i=1;i<n;i++){
             helper[i]+=helper[i-1];
         }
-
-        // for(int i=0;i<n;i++){
-        //     System.out.print(helper[i]+" ");
-        // }
-        // System.out.println();
         int ans=0,cummSum=0;
         for(int i=0;i<n;i++){
             if(helper[i]==0){
