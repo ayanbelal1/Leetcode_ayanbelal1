@@ -46,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0695-max-area-of-island](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0695-max-area-of-island) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0848-shifting-letters](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0848-shifting-letters) |
 | [0877-stone-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0877-stone-game) |
 | [0879-profitable-schemes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0879-profitable-schemes) |
 | [0994-rotting-oranges](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0994-rotting-oranges) |
@@ -172,6 +173,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0583-delete-operation-for-two-strings](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0583-delete-operation-for-two-strings) |
 | [0647-palindromic-substrings](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0678-valid-parenthesis-string) |
+| [0848-shifting-letters](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0848-shifting-letters) |
 | [0856-score-of-parentheses](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1021-remove-outermost-parentheses) |
@@ -463,6 +465,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0304-range-sum-query-2d-immutable](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0304-range-sum-query-2d-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0560-subarray-sum-equals-k) |
+| [0848-shifting-letters](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0848-shifting-letters) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
