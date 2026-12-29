@@ -82,6 +82,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2295-replace-elements-in-an-array](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2295-replace-elements-in-an-array) |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2304-minimum-path-cost-in-a-grid) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2381-shifting-letters-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2381-shifting-letters-ii) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2684-maximum-number-of-moves-in-a-grid](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2684-maximum-number-of-moves-in-a-grid) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -184,6 +185,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2262-total-appeal-of-a-string) |
+| [2381-shifting-letters-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2381-shifting-letters-ii) |
 | [2409-count-days-spent-together](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2409-count-days-spent-together) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2486-append-characters-to-string-to-make-subsequence) |
@@ -465,6 +467,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1352-product-of-the-last-k-numbers](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2256-minimum-average-difference) |
+| [2381-shifting-letters-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2381-shifting-letters-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3364-minimum-positive-sum-subarray) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Linked List
