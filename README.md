@@ -49,6 +49,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0848-shifting-letters](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0848-shifting-letters) |
 | [0877-stone-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0877-stone-game) |
 | [0879-profitable-schemes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0879-profitable-schemes) |
+| [0983-minimum-cost-for-tickets](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0983-minimum-cost-for-tickets) |
 | [0994-rotting-oranges](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0997-find-the-town-judge) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1000-minimum-cost-to-merge-stones) |
@@ -277,6 +278,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0877-stone-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0877-stone-game) |
 | [0879-profitable-schemes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0879-profitable-schemes) |
 | [0935-knight-dialer](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0935-knight-dialer) |
+| [0983-minimum-cost-for-tickets](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0983-minimum-cost-for-tickets) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1024-video-stitching](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1024-video-stitching) |
 | [1027-longest-arithmetic-subsequence](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1027-longest-arithmetic-subsequence) |
