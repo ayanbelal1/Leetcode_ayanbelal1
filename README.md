@@ -46,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0695-max-area-of-island](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0695-max-area-of-island) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0877-stone-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0877-stone-game) |
 | [0879-profitable-schemes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0879-profitable-schemes) |
 | [0994-rotting-oranges](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0997-find-the-town-judge) |
@@ -123,6 +124,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0486-predict-the-winner) |
 | [0779-k-th-symbol-in-grammar](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0779-k-th-symbol-in-grammar) |
+| [0877-stone-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0877-stone-game) |
 | [1323-maximum-69-number](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1323-maximum-69-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1352-product-of-the-last-k-numbers) |
 | [1478-allocate-mailboxes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1478-allocate-mailboxes) |
@@ -268,6 +270,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0673-number-of-longest-increasing-subsequence](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0678-valid-parenthesis-string) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [0877-stone-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0877-stone-game) |
 | [0879-profitable-schemes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0879-profitable-schemes) |
 | [0935-knight-dialer](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0935-knight-dialer) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1000-minimum-cost-to-merge-stones) |
@@ -594,12 +597,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0486-predict-the-winner](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0486-predict-the-winner) |
+| [0877-stone-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0877-stone-game) |
 | [1510-stone-game-iv](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1510-stone-game-iv) |
 ## Game Theory
 |  |
 | ------- |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0486-predict-the-winner](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0486-predict-the-winner) |
+| [0877-stone-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0877-stone-game) |
 | [1510-stone-game-iv](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1510-stone-game-iv) |
 ## Nim Game
 |  |
@@ -613,6 +618,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0486-predict-the-winner) |
+| [0877-stone-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0877-stone-game) |
 | [1510-stone-game-iv](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1510-stone-game-iv) |
 ## Recursion
 |  |
