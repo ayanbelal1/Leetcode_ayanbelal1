@@ -17,10 +17,9 @@ class Solution {
         }
         for(int i=1;i<n;i++){
             helper[i]+=helper[i-1];
-        }
-        for(int i=0;i<n;i++){
             arr[i]+=helper[i];
         }
+        arr[0]+=helper[0];
         StringBuilder sb=new StringBuilder();
         for(int i=0;i<n;i++){
             int shifted=((arr[i]%26)+26)%26;
