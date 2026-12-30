@@ -93,6 +93,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3356-zero-array-transformation-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3356-zero-array-transformation-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
@@ -235,6 +236,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3356-zero-array-transformation-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3356-zero-array-transformation-ii) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
@@ -347,6 +349,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2333-minimum-sum-of-squared-difference) |
+| [3356-zero-array-transformation-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3356-zero-array-transformation-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3934-smallest-unique-subarray) |
 ## Longest Increasing Subsequence
 |  |
@@ -476,6 +479,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2256-minimum-average-difference) |
 | [2381-shifting-letters-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2381-shifting-letters-ii) |
+| [3356-zero-array-transformation-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3356-zero-array-transformation-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3364-minimum-positive-sum-subarray) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Linked List
