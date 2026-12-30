@@ -94,6 +94,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
 | [3355-zero-array-transformation-i](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3355-zero-array-transformation-i) |
 | [3356-zero-array-transformation-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3356-zero-array-transformation-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3364-minimum-positive-sum-subarray) |
@@ -352,6 +353,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2333-minimum-sum-of-squared-difference) |
+| [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
 | [3356-zero-array-transformation-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3356-zero-array-transformation-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3934-smallest-unique-subarray) |
 ## Longest Increasing Subsequence
@@ -448,6 +450,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2333-minimum-sum-of-squared-difference](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -482,6 +485,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2256-minimum-average-difference) |
 | [2381-shifting-letters-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2381-shifting-letters-ii) |
+| [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
 | [3355-zero-array-transformation-i](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3355-zero-array-transformation-i) |
 | [3356-zero-array-transformation-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3356-zero-array-transformation-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3364-minimum-positive-sum-subarray) |
@@ -657,6 +661,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0076-minimum-window-substring](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0424-longest-repeating-character-replacement) |
+| [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Simulation
