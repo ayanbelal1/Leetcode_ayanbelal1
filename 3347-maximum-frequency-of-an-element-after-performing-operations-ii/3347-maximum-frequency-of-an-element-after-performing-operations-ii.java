@@ -1,17 +1,9 @@
 class Solution {
     public int maxFrequency(int[] nums, int k, int numOperations) {
-        int max=0;
-        int min=(int)1e9;
         HashMap<Integer,Integer>map=new HashMap<>();
         for(int x:nums){
             map.put(x,map.getOrDefault(x,0)+1);
-            max=Math.max(max,x);
-            min=Math.min(min,x);
         }
-        int diffMax=max+k;
-        int diffMin=min-k;
-        int maxSize=diffMax+Math.abs(diffMin)+1;
-        int offset=Math.max(0,-diffMin);
         TreeMap<Long,Integer>helper=new TreeMap<>();
         for(int x:nums){
             long l=(long)x-k;
