@@ -94,6 +94,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3355-zero-array-transformation-i](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3355-zero-array-transformation-i) |
 | [3356-zero-array-transformation-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3356-zero-array-transformation-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -481,6 +482,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2256-minimum-average-difference) |
 | [2381-shifting-letters-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2381-shifting-letters-ii) |
+| [3355-zero-array-transformation-i](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3355-zero-array-transformation-i) |
 | [3356-zero-array-transformation-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3356-zero-array-transformation-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3364-minimum-positive-sum-subarray) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3964-minimum-lights-to-illuminate-a-road) |
