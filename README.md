@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0046-permutations](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0046-permutations) |
 | [0055-jump-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0064-minimum-path-sum) |
+| [0078-subsets](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -523,6 +524,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0046-permutations](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0093-restore-ip-addresses) |
 ## Combinatorics
@@ -533,6 +535,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0029-divide-two-integers) |
+| [0078-subsets](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0078-subsets) |
 | [0191-number-of-1-bits](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0191-number-of-1-bits) |
 | [0461-hamming-distance](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0461-hamming-distance) |
 | [0477-total-hamming-distance](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0477-total-hamming-distance) |
