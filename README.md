@@ -425,6 +425,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0004-median-of-two-sorted-arrays) |
+| [0191-number-of-1-bits](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0347-top-k-frequent-elements) |
@@ -530,6 +531,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0029-divide-two-integers) |
+| [0191-number-of-1-bits](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0191-number-of-1-bits) |
 | [0461-hamming-distance](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0461-hamming-distance) |
 | [0779-k-th-symbol-in-grammar](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0779-k-th-symbol-in-grammar) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2220-minimum-bit-flips-to-convert-number) |
