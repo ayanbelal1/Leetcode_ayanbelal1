@@ -531,6 +531,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0029-divide-two-integers](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0029-divide-two-integers) |
 | [0779-k-th-symbol-in-grammar](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0779-k-th-symbol-in-grammar) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3882-minimum-xor-path-in-a-grid) |
