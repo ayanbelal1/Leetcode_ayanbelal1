@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0134-gas-station](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0134-gas-station) |
+| [0136-single-number](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0136-single-number) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0200-number-of-islands](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0215-kth-largest-element-in-an-array) |
@@ -536,6 +537,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0029-divide-two-integers](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0078-subsets) |
+| [0136-single-number](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0191-number-of-1-bits) |
 | [0461-hamming-distance](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0461-hamming-distance) |
 | [0477-total-hamming-distance](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0477-total-hamming-distance) |
