@@ -69,6 +69,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1289-minimum-falling-path-sum-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1406-stone-game-iii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1406-stone-game-iii) |
 | [1436-destination-city](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1436-destination-city) |
 | [1478-allocate-mailboxes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1478-allocate-mailboxes) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -142,6 +143,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0877-stone-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0877-stone-game) |
 | [1323-maximum-69-number](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1323-maximum-69-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1352-product-of-the-last-k-numbers) |
+| [1406-stone-game-iii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1406-stone-game-iii) |
 | [1478-allocate-mailboxes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1478-allocate-mailboxes) |
 | [1510-stone-game-iv](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1510-stone-game-iv) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -307,6 +309,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1223-dice-roll-simulation](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1223-dice-roll-simulation) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1289-minimum-falling-path-sum-ii) |
+| [1406-stone-game-iii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1406-stone-game-iii) |
 | [1478-allocate-mailboxes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1478-allocate-mailboxes) |
 | [1510-stone-game-iv](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1510-stone-game-iv) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -648,6 +651,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0375-guess-number-higher-or-lower-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0486-predict-the-winner](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1510-stone-game-iv) |
 ## Game Theory
 |  |
@@ -655,6 +659,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0375-guess-number-higher-or-lower-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0486-predict-the-winner](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1510-stone-game-iv) |
 ## Nim Game
 |  |
@@ -669,6 +674,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0486-predict-the-winner](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1510-stone-game-iv) |
 ## Recursion
 |  |
