@@ -357,6 +357,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0004-median-of-two-sorted-arrays) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0354-russian-doll-envelopes) |
 | [0367-valid-perfect-square](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0367-valid-perfect-square) |
@@ -771,4 +772,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
