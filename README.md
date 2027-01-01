@@ -78,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1594-maximum-non-negative-product-in-a-matrix) |
 | [1626-best-team-with-no-conflicts](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1626-best-team-with-no-conflicts) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1686-stone-game-vi](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1686-stone-game-vi) |
 | [1765-map-of-highest-peak](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1765-map-of-highest-peak) |
 | [1882-process-tasks-using-servers](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1882-process-tasks-using-servers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -149,6 +150,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1510-stone-game-iv](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1510-stone-game-iv) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1563-stone-game-v](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1563-stone-game-v) |
+| [1686-stone-game-vi](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1686-stone-game-vi) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2409-count-days-spent-together](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3360-stone-removal-game) |
@@ -346,6 +348,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1024-video-stitching](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1024-video-stitching) |
 | [1323-maximum-69-number](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1323-maximum-69-number) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1686-stone-game-vi](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1686-stone-game-vi) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2486-append-characters-to-string-to-make-subsequence) |
@@ -467,6 +470,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1478-allocate-mailboxes](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1478-allocate-mailboxes) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1626-best-team-with-no-conflicts](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1626-best-team-with-no-conflicts) |
+| [1686-stone-game-vi](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1686-stone-game-vi) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -486,6 +490,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0239-sliding-window-maximum](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0239-sliding-window-maximum) |
 | [0264-ugly-number-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0347-top-k-frequent-elements) |
+| [1686-stone-game-vi](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1686-stone-game-vi) |
 | [1882-process-tasks-using-servers](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1882-process-tasks-using-servers) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -656,6 +661,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0877-stone-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1510-stone-game-iv) |
+| [1686-stone-game-vi](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1686-stone-game-vi) |
 ## Game Theory
 |  |
 | ------- |
@@ -665,6 +671,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1406-stone-game-iii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1563-stone-game-v) |
+| [1686-stone-game-vi](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1686-stone-game-vi) |
 ## Nim Game
 |  |
 | ------- |
@@ -680,6 +687,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0877-stone-game](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1510-stone-game-iv) |
+| [1686-stone-game-vi](https://github.com/ayanbelal1/Leetcode_ayanbelal1/tree/master/1686-stone-game-vi) |
 ## Recursion
 |  |
 | ------- |
