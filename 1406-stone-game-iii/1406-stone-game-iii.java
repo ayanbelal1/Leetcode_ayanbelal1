@@ -1,11 +1,11 @@
 class Solution {
     int n;
-    int []prefix;
-    Integer []dp;
+    int []prefix,dp;
     public String stoneGameIII(int[] stoneValue) {
         n=stoneValue.length;
         prefix=new int[n];
-        dp=new Integer[n+1];
+        dp=new int[n+1];
+        Arrays.fill(dp,(int)-1e9);
         prefix[0]=stoneValue[0];
         for(int i=1;i<n;i++){
             prefix[i]=prefix[i-1]+stoneValue[i];
@@ -16,7 +16,7 @@ class Solution {
     }
     private int solve(int i){
         if(i>=n) return 0;
-        if(dp[i]!=null) return dp[i];
+        if(dp[i]!=(int)-1e9) return dp[i];
 
         int max=(int)-1e9;
         for(int x=1;x<=3;x++){
