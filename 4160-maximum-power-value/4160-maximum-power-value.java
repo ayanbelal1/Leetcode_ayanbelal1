@@ -19,7 +19,7 @@ class Solution {
     private long power(long a,long b){
         long ans=1;
         while(b>0){
-            if(b%2==1){
+            if((b&1)==1){
                 ans=(ans*a)%MOD;
             }
             a=(a*a)%MOD;
