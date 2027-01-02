@@ -5,8 +5,9 @@ class Solution {
         int low=1,high=n-1;
         while(low<high){
             int mid=low+((high-low)>>1);
-            double diff=(n-mid-1)*Math.log1p(1.0/mid)-Math.log(mid);
-            if(diff>=0){
+            double a=(n-mid)*Math.log(mid);
+            double b=(n-mid-1)*Math.log(mid+1);
+            if(a<b){
                 low=mid+1;
             }
             else{
