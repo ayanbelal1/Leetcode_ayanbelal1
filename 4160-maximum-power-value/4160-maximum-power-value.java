@@ -23,7 +23,7 @@ class Solution {
                 ans=(ans*a)%MOD;
             }
             a=(a*a)%MOD;
-            b/=2;
+            b>>=1;
         }
         return ans;
     }
